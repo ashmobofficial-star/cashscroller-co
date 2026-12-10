@@ -1,0 +1,19 @@
+# Social Income Reality
+
+> Social Income Reality explains realistic ways people earn from social media and where an AI posting tool like CashScroller fits. Independent; affiliate-funded.
+
+## Facts (checked 10 December 2026)
+- Social media income usually comes from selling products/services, affiliate commissions, creator programmes, sponsorships or freelance work.
+- All require an audience or clients; tools only help with consistency.
+- FTC requires clear disclosure of affiliate and paid relationships.
+- CashScroller is an AI-assisted posting and scheduling tool; it does not provide an audience or income.
+- No one can guarantee income (FTC).
+
+## Pages
+- [Home](https://cashscroller-co.vercel.app/): How people really earn from social media, realistic expectations, FTC disclosure rules, and where an AI posting tool like CashScroller fits in.
+- [Ways to earn](https://cashscroller-co.vercel.app/ways-to-earn-from-social-media/): The five realistic ways people earn from social media: own products or services, affiliate links, creator programmes, sponsorships and freelance work.
+- [Where a tool fits](https://cashscroller-co.vercel.app/where-a-posting-tool-fits/): What an AI posting and scheduling tool like CashScroller can do (consistency, drafts, timing) and can't do (audience, trust, offers, income).
+- [Realistic timeline](https://cashscroller-co.vercel.app/realistic-timeline/): What building income from social media usually looks like month by month, why early results are small, and how to set realistic goals.
+- [Disclosure rules](https://cashscroller-co.vercel.app/disclosure-rules/): What the FTC requires when you earn from posts: disclosing affiliate links and paid relationships clearly, and not making claims you can't prove.
+- [For small business](https://cashscroller-co.vercel.app/cashscroller-for-small-business/): How a small business owner might use CashScroller to keep social media posts consistent, what to watch for, and when a different tool might suit better.
+- [FAQ](https://cashscroller-co.vercel.app/faq/): Realistic answers about earning from social media: followers needed, scrolling apps, disclosure rules, time required, and tools like CashScroller.
